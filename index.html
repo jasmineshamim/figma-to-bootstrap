@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en" data-bs-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>website</title>
+    <link
+      rel="stylesheet"
+      href="bootstrap-6.0.0-alpha.2-dist/bootstrap-6.0.0-alpha.2-dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <div class="container-fluid">
+      <!-- Nav Section -->
+      <div class="container">
+        <nav
+          class="navbar sm:navbar-expand bg-dark-blue text-color rounded-7 mt-10 px-2 lg:px-8"
+        >
+          <div class="container-fluid">
+            <a class="navbar-brand d-flex gap-4" href="#">
+              <img src="/images/nav-logo.png" alt="logo" />
+              <span class="fw-medium">Cristian Muñoz</span>
+            </a>
+            <button
+              class="btn-icon navbar-toggler"
+              type="button"
+              data-bs-toggle="drawer"
+              data-bs-target="#navbarNav"
+              aria-controls="navbarNav"
+              aria-label="Toggle navigation"
+            >
+              <span class="navbar-toggler-icon" aria-hidden="true"></span>
+            </button>
+            <dialog
+              class="drawer drawer-end"
+              id="navbarNav"
+              aria-labelledby="navbarNavLabel"
+            >
+              <div class="drawer-header">
+                <a class="navbar-brand d-flex gap-4" href="#">
+                  <img src="/images/nav-logo.png" alt="logo" />
+                  <span class="fw-medium">Cristian Muñoz</span>
+                </a>
+                <button
+                  type="button"
+                  class="btn-close bg-white"
+                  data-bs-dismiss="drawer"
+                  aria-label="Close"
+                ></button>
+              </div>
+              <div class="drawer-body justify-content-center">
+                <ul class="navbar-nav gap-8">
+                  <li class="nav-item justify-content-center">
+                    <a class="nav-link active" aria-current="page" href="#"
+                      >Home</a
+                    >
+                  </li>
+                  <li class="nav-item justify-content-center">
+                    <a class="nav-link" href="#">Skills</a>
+                  </li>
+                  <li class="nav-item justify-content-center">
+                    <a class="nav-link" href="#">Portfolio</a>
+                  </li>
+                  <li class="nav-item justify-content-center">
+                    <a class="nav-link" href="#">Blog</a>
+                  </li>
+                </ul>
+              </div>
+            </dialog>
+            <button
+              type="button"
+              class="d-none md:d-block md:px-2 lg:px-7 rounded-4 py-2 border-0 bg-white bg-purple hover-lift fs-sm fw-medium"
+            >
+              Contact Me
+            </button>
+          </div>
+        </nav>
+      </div>
+      <!-- Hero Section -->
+      <div class=" row d-flex container my-10">
+        
+        <!-- Left Section -->
+        <div class="col-12 md:col-5 md:mx-2 mx-5 bg-danger">
+
+            <h1 class="fs-5xl fg-primary fw-bold mb-8">
+              Hi, I
+              <span class="position-relative"
+                >am <img class="highlight w-3" src="/images/Highlight.png" />
+              </span>
+              <br />
+              <span class="position-relative"
+                >Cristian
+                <img
+                  class="position-absolute bottom-0 w-4 img-palate"
+                  src="/images/color-palate.png"
+                  alt="color palate"
+                />
+              </span>
+            </h1>
+      
+           <p class="mb-8 md:fs-xs fs-sm w-75">I am a UI/UX Designer, I like to make interfaces simple and aesthetically pleasing for users; The idea is not to create an interface for creating it, it is that users prefer you because your product is easy to use.</p>
+           <button  class="md:px-2 lg:px-7 rounded-4 py-3 px-6 border-0 bg-white gridient-bg  fw-medium"><span>¡Contact Me!</span>
+            <img class="w-1 fg-white border-0" src="/images/arrow-circle.png" alt="arrow-circle">
+           </button>
+           <br>
+            <img class="w-10 position-relative arrow" src="/images/arrow.png" alt="">
+        </div>
+
+        <!-- Right Section -->
+        <div class="col-6 d-none md:d-block bg-purple">
+          <img class="img-fluid" src="/images/hero.png" alt="hero-img">
+        </div>
+
+      </div>
+
+    </div>
+
+    <script src="/bootstrap-6.0.0-alpha.2-dist/bootstrap-6.0.0-alpha.2-dist/js/bootstrap.bundle.js"></script>
+  </body>
+</html>

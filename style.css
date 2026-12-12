@@ -1,0 +1,69 @@
+:root{
+    --white: #FFFFFF;
+    --danger-blue: #1B1C37; 
+    --purple: #7579FF;
+}
+.bg-purple{
+background-color: #7579FF !important;
+}
+.bg-white{
+    background-color: #FFFFFF;
+    color: #FFFFFF;
+}
+.bg-dot{
+    background-color: #EDEEFF;
+}
+
+.bg-dark-blue{
+    background-color: #1B1C37;
+}
+.text-color {
+    color: #FFFFFF !important;
+}
+
+.navbar-brand,
+.nav-link,
+.btn{
+    color: #FFFFFF;
+}
+.navbar-toggler-icon {
+    background-color: #FFFFFF;
+}
+
+.nav-item:hover{
+    text-decoration: underline;
+    text-decoration-color: #7579FF; 
+    text-decoration-thickness: 2.3px;
+    text-underline-offset: 8px;
+     transition: all 0.3s ease-in;
+}
+.drawer{
+    /* opacity: 0.9;
+    background-color: transparent; */
+    background-color: #1B1C37;
+}
+.navbar-toggler {
+    --bs-btn-bg: transparent;
+    --bs-btn-hover-bg: var(--purple);
+    transition: all 0.4s ease-in-out;
+}
+.fg-primary{
+    color: #1B1C37;
+}
+.highlight{
+    position: absolute;
+    top: -5px;
+    right: -30px;
+    transform: rotate(-5deg);
+}
+.img-palate{
+    bottom: 15px;
+    margin-left: 6px;
+}
+.gridient-bg{
+   background: linear-gradient(97deg,rgba(177, 38, 239, 1) 0%, rgba(135, 95, 250, 1) 100%);
+}
+.arrow{
+    right: -170px;
+    top: -50px;
+}
