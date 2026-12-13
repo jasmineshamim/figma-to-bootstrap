@@ -11,7 +11,7 @@ background-color: #7579FF !important;
     color: #FFFFFF;
 }
 .bg-dot{
-    background-color: #EDEEFF;
+    background-color: #ebecee;
 }
 
 .bg-dark-blue{
@@ -58,7 +58,7 @@ background-color: #7579FF !important;
 }
 .img-palate{
     bottom: 15px;
-    margin-left: 6px;
+    margin-left: 10px;
 }
 .gridient-bg{
    background: linear-gradient(97deg,rgba(177, 38, 239, 1) 0%, rgba(135, 95, 250, 1) 100%);
@@ -66,4 +66,14 @@ background-color: #7579FF !important;
 .arrow{
     right: -170px;
     top: -50px;
+}
+.mini-circle{
+    height: 35px;
+    width: 35px;
+}
+.right-circle{
+    position: absolute;
+    top: 7.5rem;
+    right: 0px;
+
 }

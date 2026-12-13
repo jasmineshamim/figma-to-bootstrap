@@ -11,7 +11,7 @@
     <link rel="stylesheet" href="style.css" />
   </head>
   <body>
-    <div class="container-fluid">
+    <div class="container-fluid overflow-x-hidden">
       <!-- Nav Section -->
       <div class="container">
         <nav
@@ -78,42 +78,95 @@
         </nav>
       </div>
       <!-- Hero Section -->
-      <div class=" row d-flex container my-10">
-        
+      <div class="row d-flex container my-10">
         <!-- Left Section -->
-        <div class="col-12 md:col-5 md:mx-2 mx-5 bg-danger">
+        <div class="col-12 lg:col-5 md:mx-2 lg:mx-10 mt-2 lg:mt-12 z-2">
+          <h1 class="md:fs-5xl fs-6xl fg-primary fw-bold mb-8">
+            Hi, I
+            <span class="position-relative"
+              >am <img class="highlight w-3" src="/images/Highlight.png" />
+            </span>
+            <br />
+            <span class="position-relative"
+              >Cristian
+              <img
+                class="position-absolute bottom-0 w-25 img-palate"
+                src="/images/color-palate.png"
+                alt="color palate"
+              />
+            </span>
+          </h1>
 
-            <h1 class="fs-5xl fg-primary fw-bold mb-8">
-              Hi, I
-              <span class="position-relative"
-                >am <img class="highlight w-3" src="/images/Highlight.png" />
-              </span>
-              <br />
-              <span class="position-relative"
-                >Cristian
-                <img
-                  class="position-absolute bottom-0 w-4 img-palate"
-                  src="/images/color-palate.png"
-                  alt="color palate"
-                />
-              </span>
-            </h1>
-      
-           <p class="mb-8 md:fs-xs fs-sm w-75">I am a UI/UX Designer, I like to make interfaces simple and aesthetically pleasing for users; The idea is not to create an interface for creating it, it is that users prefer you because your product is easy to use.</p>
-           <button  class="md:px-2 lg:px-7 rounded-4 py-3 px-6 border-0 bg-white gridient-bg  fw-medium"><span>¡Contact Me!</span>
-            <img class="w-1 fg-white border-0" src="/images/arrow-circle.png" alt="arrow-circle">
-           </button>
-           <br>
-            <img class="w-10 position-relative arrow" src="/images/arrow.png" alt="">
+          <p class="mb-8 fs-sm w-75">
+            I am a UI/UX Designer, I like to make interfaces simple and
+            aesthetically pleasing for users; The idea is not to create an
+            interface for creating it, it is that users prefer you because your
+            product is easy to use.
+          </p>
+          <button
+            class="z-2 position-relative md:px-2 lg:px-7 rounded-4 py-3 px-6 border-0 bg-white gridient-bg fw-medium"
+          >
+            <span>¡Contact Me!</span>
+            <img
+              class="w-1 fg-white border-0"
+              src="/images/arrow-circle.png"
+              alt="arrow-circle"
+            />
+          </button>
+          <br />
+          <img class="w-10 position-relative arrow" src="/images/arrow.png" />
         </div>
 
         <!-- Right Section -->
-        <div class="col-6 d-none md:d-block bg-purple">
-          <img class="img-fluid" src="/images/hero.png" alt="hero-img">
+        <div class="col-6 d-none lg:d-block">
+          <img class="img-fluid" src="/images/hero.png" alt="hero-img" />
+        </div>
+      </div>
+      <!-- Mini Circle -->
+      <div class="">
+        <div
+          class="z-0 d-flex gap-4 position-absolute bottom-0 start-0 translate-middle-x"
+        >
+          <div class="d-grid row-gap-4">
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+          </div>
+          <div class="d-grid row-gap-4">
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+          </div>
+          <div class="d-grid row-gap-4">
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+          </div>
         </div>
 
+        <!-- Mini Circle -->
+        <div class="z-0 d-flex gap-4 right-circle overflow-x-hidden">
+          <div class="d-grid row-gap-4">
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+          </div>
+          <div class="d-grid row-gap-4">
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+          </div>
+          <div class="d-grid row-gap-4">
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+            <div class="rounded-circle bg-dot mini-circle"></div>
+          </div>
+        </div>
       </div>
-
+      <!-- Skills Section -->
+      <div>
+        
+      </div>
     </div>
 
     <script src="/bootstrap-6.0.0-alpha.2-dist/bootstrap-6.0.0-alpha.2-dist/js/bootstrap.bundle.js"></script>
