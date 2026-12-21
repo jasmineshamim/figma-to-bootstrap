@@ -12,126 +12,269 @@
   </head>
   <body>
     <div class="container-fluid overflow-x-hidden">
-      <!-- Nav Section -->
-      <div class="container">
-        <nav
-          class="navbar sm:navbar-expand bg-dark-blue text-color rounded-7 mt-10 px-2 lg:px-8"
-        >
-          <div class="container-fluid">
-            <a class="navbar-brand d-flex gap-4" href="#">
-              <img src="/images/nav-logo.png" alt="logo" />
-              <span class="fw-medium">Cristian Muñoz</span>
-            </a>
-            <button
-              class="btn-icon navbar-toggler"
-              type="button"
-              data-bs-toggle="drawer"
-              data-bs-target="#navbarNav"
-              aria-controls="navbarNav"
-              aria-label="Toggle navigation"
-            >
-              <span class="navbar-toggler-icon" aria-hidden="true"></span>
-            </button>
-            <dialog
-              class="drawer drawer-end"
-              id="navbarNav"
-              aria-labelledby="navbarNavLabel"
-            >
-              <div class="drawer-header">
-                <a class="navbar-brand d-flex gap-4" href="#">
-                  <img src="/images/nav-logo.png" alt="logo" />
-                  <span class="fw-medium">Cristian Muñoz</span>
-                </a>
-                <button
-                  type="button"
-                  class="btn-close bg-white"
-                  data-bs-dismiss="drawer"
-                  aria-label="Close"
-                ></button>
-              </div>
-              <div class="drawer-body justify-content-center">
-                <ul class="navbar-nav gap-8">
-                  <li class="nav-item justify-content-center">
-                    <a class="nav-link active" aria-current="page" href="#"
-                      >Home</a
-                    >
-                  </li>
-                  <li class="nav-item justify-content-center">
-                    <a class="nav-link" href="#">Skills</a>
-                  </li>
-                  <li class="nav-item justify-content-center">
-                    <a class="nav-link" href="#">Portfolio</a>
-                  </li>
-                  <li class="nav-item justify-content-center">
-                    <a class="nav-link" href="#">Blog</a>
-                  </li>
-                </ul>
-              </div>
-            </dialog>
-            <button
-              type="button"
-              class="d-none md:d-block md:px-2 lg:px-7 rounded-4 py-2 border-0 bg-white bg-purple hover-lift fs-sm fw-medium"
-            >
-              Contact Me
-            </button>
-          </div>
-        </nav>
-      </div>
-      <!-- Hero Section -->
-      <div class="row d-flex container my-10">
-        <!-- Left Section -->
-        <div class="col-12 lg:col-5 md:mx-2 lg:mx-10 mt-2 lg:mt-12 z-2">
-          <h1 class="md:fs-5xl fs-6xl fg-primary fw-bold mb-8">
-            Hi, I
-            <span class="position-relative"
-              >am <img class="highlight w-3" src="/images/Highlight.png" />
-            </span>
-            <br />
-            <span class="position-relative"
-              >Cristian
-              <img
-                class="position-absolute bottom-0 w-25 img-palate"
-                src="/images/color-palate.png"
-                alt="color palate"
-              />
-            </span>
-          </h1>
-
-          <p class="mb-8 fs-sm w-75">
-            I am a UI/UX Designer, I like to make interfaces simple and
-            aesthetically pleasing for users; The idea is not to create an
-            interface for creating it, it is that users prefer you because your
-            product is easy to use.
-          </p>
-          <button
-            class="z-2 position-relative md:px-2 lg:px-7 rounded-4 py-3 px-6 border-0 bg-white gridient-bg fw-medium"
+      <div class="container position-relative">
+        <!-- Nav Section -->
+        <div class="container">
+          <nav
+            class="navbar sm:navbar-expand dark-blue text-color rounded-7 mt-10 px-2 lg:px-8"
           >
-            <span>¡Contact Me!</span>
-            <img
-              class="w-1 fg-white border-0"
-              src="/images/arrow-circle.png"
-              alt="arrow-circle"
-            />
-          </button>
-          <br />
-          <img class="w-10 position-relative arrow" src="/images/arrow.png" />
+            <div class="container-fluid">
+              <a class="navbar-brand d-flex gap-4" href="#">
+                <img src="/images/nav-logo.png" alt="logo" />
+                <span class="fw-medium">Cristian Muñoz</span>
+              </a>
+              <button
+                class="btn-icon navbar-toggler"
+                type="button"
+                data-bs-toggle="drawer"
+                data-bs-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-label="Toggle navigation"
+              >
+                <span class="navbar-toggler-icon" aria-hidden="true"></span>
+              </button>
+              <dialog
+                class="drawer drawer-end"
+                id="navbarNav"
+                aria-labelledby="navbarNavLabel"
+              >
+                <div class="drawer-header">
+                  <a class="navbar-brand d-flex gap-4" href="#">
+                    <img src="/images/nav-logo.png" alt="logo" />
+                    <span class="fw-medium">Cristian Muñoz</span>
+                  </a>
+                  <button
+                    type="button"
+                    class="btn-close bg-white"
+                    data-bs-dismiss="drawer"
+                    aria-label="Close"
+                  ></button>
+                </div>
+                <div class="drawer-body justify-content-center">
+                  <ul class="navbar-nav gap-8">
+                    <li class="nav-item justify-content-center">
+                      <a class="nav-link active" aria-current="page" href="#"
+                        >Home</a
+                      >
+                    </li>
+                    <li class="nav-item justify-content-center">
+                      <a class="nav-link" href="#">Skills</a>
+                    </li>
+                    <li class="nav-item justify-content-center">
+                      <a class="nav-link" href="#">Portfolio</a>
+                    </li>
+                    <li class="nav-item justify-content-center">
+                      <a class="nav-link" href="#">Blog</a>
+                    </li>
+                  </ul>
+                </div>
+              </dialog>
+              <button
+                type="button"
+                class="nav-button d-none md:d-block md:px-2 lg:px-7 rounded-4 py-2 border-0 bg-white bg-purple fs-sm fw-medium"
+              >
+                Contact Me
+              </button>
+            </div>
+          </nav>
         </div>
+        <!-- Hero Section -->
+        <section class="row d-flex container my-10">
+          <!-- Left Section -->
+          <div class="col-12 lg:col-5 md:mx-2 lg:mx-10 mt-2 lg:mt-12 z-2 ">
+            <h1 class="md:fs-5xl fs-6xl fg-primary fw-bold mb-8 heading-ani">
+              Hi, I
+              <span class="position-relative"
+                >am <img class="highlight w-3" src="/images/Highlight.png" />
+              </span>
+              <br />
+              <span class="position-relative"
+                >Cristian
+                <img
+                  class="position-absolute bottom-0 w-25 img-palate"
+                  src="/images/color-palate.png"
+                  alt="color palate"
+                />
+              </span>
+            </h1>
 
-        <!-- Right Section -->
-        <div class="col-6 d-none lg:d-block">
-          <img class="img-fluid" src="/images/hero.png" alt="hero-img" />
+            <p class="mb-8 fs-sm w-75 heading-ani">
+              I am a UI/UX Designer, I like to make interfaces simple and
+              aesthetically pleasing for users; The idea is not to create an
+              interface for creating it, it is that users prefer you because
+              your product is easy to use.
+            </p>
+            <button
+              class="z-2 position-relative md:px-2 lg:px-7 rounded-4 py-3 px-6 border-0 bg-white gridient-bg fw-medium neon-border heading-ani "
+            >
+              <span>¡Contact Me!</span>
+              <img
+                class="w-1 fg-white border-0"
+                src="/images/arrow-circle.png"
+                alt="arrow-circle"
+              />
+            </button>
+            <br />
+            <img class="w-10 position-relative arrow" src="/images/arrow.png" />
+          </div>
+
+          <!-- Right Section -->
+          <div class="col-6 d-none lg:d-block ">
+            <img class="img-fluid heading-ani" src="/images/hero.png" alt="hero-img" />
+          </div>
+        </section>
+        <!-- Mini Circle -->
+        <div class="container">
+          <div class="z-0 lg:d-flex d-none gap-4 position-absolute left-circle">
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+          </div>
+
+          <!-- Mini Circle -->
+          <div
+            class="z-0 lg:d-flex d-none gap-4 right-circle overflow-x-hidden"
+          >
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Skills Section -->
+    <section class="container position-relative z-5">
+      <div class="position-relative glow"></div>
+      <!-- Skill Heading -->
+      <h1>
+        <span class="fs-5xl fw-bold md:fw-semibold gridient-color">Skills</span>
+        <img
+          class="bottom-50 w-8 translate-middle-x skill-img"
+          src="/images/skill.png"
+          alt="skill-top-img"
+        />
+      </h1>
+      <div class="container-fluid">
+        <div class="container border-top border-2 border-secondary py-5">
+          <!-- Progress Bar Section -->
+          <div class="container py-5">
+            <div
+              class="text-center grid grid-cols-2 lg:grid-cols-4 justify-content-center gap-10"
+            >
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 90; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">90%</span>
+                </div>
+                <h5 class="text-center mt-3">Figma / Adobe XD</h5>
+              </div>
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 80; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">80%</span>
+                </div>
+                <h5 class="text-center mt-3">UI Desing</h5>
+              </div>
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 75; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">75%</span>
+                </div>
+                <h5 class="text-center mt-3">Information Architecture</h5>
+              </div>
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 75; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">75%</span>
+                </div>
+                <h5 class="text-center mt-3">UX Desing</h5>
+              </div>
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 75; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">75%</span>
+                </div>
+                <h5 class="text-center mt-3">Prototyping</h5>
+              </div>
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 75; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">75%</span>
+                </div>
+                <h5 class="text-center mt-3">Box Model</h5>
+              </div>
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 75; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">75%</span>
+                </div>
+                <h5 class="text-center mt-3">Business Model Canvas</h5>
+              </div>
+              <!-- 75% Progress Circle -->
+              <div class="circle-box mx-auto">
+                <div
+                  class="circular-progress d-flex justify-content-center align-items-center rounded-circle"
+                  style="--value: 75; --color: var(--bs-primary)"
+                >
+                  <span class="progress-value fw-semibold fs-xl">75%</span>
+                </div>
+                <h5 class="text-center mt-3">Designing</h5>
+              </div>
+            </div>
+          </div>
         </div>
       </div>
       <!-- Mini Circle -->
-      <div class="">
+      <div>
         <div
-          class="z-0 d-flex gap-4 position-absolute bottom-0 start-0 translate-middle-x"
+          class="z-0 gap-4 position-absolute skill-dot-one translate-middle-x d-none lg:d-flex"
         >
-          <div class="d-grid row-gap-4">
-            <div class="rounded-circle bg-dot mini-circle"></div>
-            <div class="rounded-circle bg-dot mini-circle"></div>
-            <div class="rounded-circle bg-dot mini-circle"></div>
-          </div>
           <div class="d-grid row-gap-4">
             <div class="rounded-circle bg-dot mini-circle"></div>
             <div class="rounded-circle bg-dot mini-circle"></div>
@@ -145,12 +288,7 @@
         </div>
 
         <!-- Mini Circle -->
-        <div class="z-0 d-flex gap-4 right-circle overflow-x-hidden">
-          <div class="d-grid row-gap-4">
-            <div class="rounded-circle bg-dot mini-circle"></div>
-            <div class="rounded-circle bg-dot mini-circle"></div>
-            <div class="rounded-circle bg-dot mini-circle"></div>
-          </div>
+        <div class="z-0 gap-4 skill-dot overflow-x-hidden d-none lg:d-flex">
           <div class="d-grid row-gap-4">
             <div class="rounded-circle bg-dot mini-circle"></div>
             <div class="rounded-circle bg-dot mini-circle"></div>
@@ -163,11 +301,326 @@
           </div>
         </div>
       </div>
-      <!-- Skills Section -->
-      <div>
-        
+    </section>
+
+    <!-- About Section -->
+    <section
+      class="container-fluid dark-section bg-dark-blue bg-dark-blue overflow-hidden about-sec"
+    >
+      <div class="container py-12 position-relative">
+        <div class="glow position-absolute bottom-0"></div>
+        <h1 class="fg-white fs-4xl text-center">About Me</h1>
+        <div class="glow-gridient position-absolute start-50 bottom-50"></div>
+
+        <div class="row margin-y mx-auto position-relative bg-white  z-1" style="border-radius: 30px;">
+ <!-- Bas yeh ek extra div add karein -->
+    <div class="border-box"></div>
+          <div class="col-4 d-flex flex-column text-center py-10">
+            <img class="img-fluid img-w mx-auto" src="/images/medal-star.png" />
+            <span class="custom-head fw-bolder text">100%</span>
+            <h5 class="text-gray custom-heading">Responsibility</h5>
+          </div>
+
+          <div
+            class="col-4 pt-12 text-center d-flex justify-content-center position-relative"
+          >
+            <div
+              class="colombian-card d-flex flex-column justify-content-center align-middle shadow-xl shadow-danger"
+            >
+              <span class="custom-head fg-white fw-bolder">100%</span>
+              <h5 class="fg-white custom-heading">Colombian</h5>
+            </div>
+          </div>
+
+          <div class="col-4 py-10 position-relative">
+            <img
+              src="/images/about-high.png"
+              class="position-absolute about-img"
+            />
+            <div class="d-flex flex-column text-center">
+              <img
+                class="img-fluid img-w mx-auto"
+                src="/images/calendar-tick.png"
+              />
+              <span class="custom-head fw-bolder text">100%</span>
+              <h5 class="text-gray custom-heading">Puntuality</h5>
+            </div>
+          </div>
+        </div>
+
+        <div class="container">
+          <div class="z-0 d-flex gap-4 about-dot-left">
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+          </div>
+
+          <!-- Mini Circle -->
+          <div
+            class="z-0 d-flex gap-4 overflow-x-hidden about-dot-right"
+          >
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+              <div class="rounded-circle bg-dot mini-circle"></div>
+            </div>
+          </div>
+        </div>
       </div>
-    </div>
+      <!-- Exact Image Jaisa Wave Curve -->
+      <div class="wave-divider">
+        <svg viewBox="0 0 1440 220" preserveAspectRatio="none">
+          <path
+            fill="#ffffff"
+            d="M0,120 C380,10 920,240 1440,140 L1440,220 L0,220 Z"
+          ></path>
+        </svg>
+      </div>
+    </section>
+    <!-- Portfolio Section -->
+    <section class="container-fluid portfolio-sec">
+      <div class="container">
+        <div class="position-relative">
+          <span
+            class="fs-5xl fw-bold md:fw-semibold gridient-color portfolio-head"
+            >Portfolio</span
+          >
+          <img
+            class="portfolio-under"
+            src="/images/portfolio-underline.png"
+            alt="underline"
+          />
+        </div>
+
+        <div class="border-top  py-12 ">
+          <!-- card scroller -->
+          <div id="carouselMultiple" class="carousel slide" data-bs-ends="stop">
+            <div class="carousel-inner padding-top px-3 ">
+              <div class="carousel-item active">
+                <div
+                  class="card w-100 hover-lift shadow-xl p-3 rounded bg-body position-relative mx-auto"
+                >
+                    <div class="border-box"></div>
+                  <img
+                    src="/images/portfolio1.png"
+                    class="card-img-top  position-absolute bottom-50 start-50 translate-middle-x"
+                  />
+                  <div class="card-body d-flex flex-column justify-content-end">
+                    <h4 class="card-title gridient-color">Eventos Premium</h4>
+                    <span class="card-text"> Elegante - Serio - Estatus </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="card w-100 hover-lift shadow-xl p-3 rounded bg-body position-relative mx-auto"
+                >
+                    <div class="border-box"></div>
+                  <img
+                    src="/images/portfolio2.png"
+                    class="card-img-top   position-absolute bottom-50 start-50 translate-middle-x"
+                  />
+                  <div class="card-body d-flex flex-column justify-content-end">
+                    <h4 class="card-title gridient-color">Eventos Premium</h4>
+                    <span class="card-text"> Elegante - Serio - Estatus </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="card w-100 hover-lift shadow-xl p-3 rounded bg-body position-relative mx-auto"
+                >
+                    <div class="border-box"></div>
+                  <img
+                    src="/images/portfolio3.png"
+                    class="card-img-top   position-absolute bottom-50 start-50 translate-middle-x"
+                  />
+                  <div class="card-body d-flex flex-column justify-content-end">
+                    <h4 class="card-title gridient-color">Eventos Premium</h4>
+                    <span class="card-text"> Elegante - Serio - Estatus </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="card w-100 hover-lift shadow-xl p-3 rounded bg-body position-relative mx-auto"
+                >
+                    <div class="border-box"></div>
+                  <img
+                    src="/images/portfolio1.png"
+                    class="card-img-top   position-absolute bottom-50 start-50 translate-middle-x"
+                  />
+                  <div class="card-body d-flex flex-column justify-content-end">
+                    <h4 class="card-title gridient-color">Eventos Premium</h4>
+                    <span class="card-text"> Elegante - Serio - Estatus </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="card w-100 hover-lift shadow-xl p-3 rounded bg-body position-relative mx-auto"
+                >
+                    <div class="border-box"></div>
+                  <img
+                    src="/images/portfolio2.png"
+                    class="card-img-top position-absolute bottom-50 start-50 translate-middle-x"
+                  />
+                  <div class="card-body d-flex flex-column justify-content-end">
+                    <h4 class="card-title gridient-color">Eventos Premium</h4>
+                    <span class="card-text"> Elegante - Serio - Estatus </span>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div
+                  class="card w-100 hover-lift shadow-xl p-3 rounded bg-body position-relative mx-auto"
+                >
+                    <div class="border-box"></div>
+                  <img
+                    src="/images/portfolio3.png"
+                    class="card-img-top position-absolute bottom-50 start-50 translate-middle-x"
+                  />
+                  <div class="card-body d-flex flex-column justify-content-end">
+                    <h4 class="card-title gridient-color">Eventos Premium</h4>
+                    <span class="card-text"> Elegante - Serio - Estatus </span>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="d-flex justify-content-between align-items-center">
+              <div>
+                <button
+                  class="btn-icon btn-sm"
+                  type="button"
+                  data-bs-target="#carouselMultiple"
+                  data-bs-slide="prev"
+                  style="--bs-carousel-control-icon-width: 1rem"
+                >
+                  <span class="carousel-icon-prev" aria-hidden="true"></span>
+                  <span class="visually-hidden">Previous</span>
+                </button>
+                <button
+                  class="btn-icon btn-sm"
+                  type="button"
+                  data-bs-target="#carouselMultiple"
+                  data-bs-slide="next"
+                  style="--bs-carousel-control-icon-width: 1rem"
+                >
+                  <span class="carousel-icon-next" aria-hidden="true"></span>
+                  <span class="visually-hidden">Next</span>
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer Section -->
+    <footer class="container-fluid footer overflow-hidden mt-5 position-relative ">
+      <div class="container text-center py-10 z-3 position-relative">
+        <div class="pb-6 d-flex gap-9 justify-content-center">
+          <img class="w-2" src="/images/instagram.png" alt="insta Image" />
+          <img class="w-2" src="/images/facebook.png" alt="facebook Image" />
+          <img class="w-2" src="/images/linkedin.png" alt="linkedin Image" />
+          <img class="w-2" src="/images/twitter.png" alt="Twitter Image" />
+        </div>
+        <p class="my-0 p-text">
+          Cristian David Muñoz Camayo @tianmunooz © 2022
+        </p>
+
+      </div>
+
+       <div class="container bg-danger d-none md:d-block">
+          <div class="z-0 d-flex gap-4 footer-left">
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle "></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+          </div>
+
+          <!-- Mini Circle -->
+          <div
+            class="z-0 d-flex gap-4 footer-right"
+          >
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+            <div class="d-grid row-gap-4">
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+              <div class="rounded-circle bg-dark-blue mini-circle"></div>
+            </div>
+          </div>
+       
+        </div>
+       
+      </footer>
 
     <script src="/bootstrap-6.0.0-alpha.2-dist/bootstrap-6.0.0-alpha.2-dist/js/bootstrap.bundle.js"></script>
   </body>
